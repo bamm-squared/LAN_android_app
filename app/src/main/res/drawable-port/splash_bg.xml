@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Fallback color behind the image -->
+    <item android:drawable="@android:color/black"/>
+    <!-- Big portrait bitmap centered; because it's larger than the screen,
+         it effectively center-crops to fill the display without distortion. -->
+    <item>
+        <bitmap
+            android:src="@drawable/splash_icon"
+            android:gravity="center"
+            android:tileMode="disabled"/>
+    </item>
+</layer-list>
